@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New transfer | DemoBank</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="dashboard.html"><span class="brand-mark">D</span> DemoBank</a><nav class="main-nav" aria-label="Main navigation"><a href="dashboard.html">Overview</a><a class="active" href="transfer.html">Transfers</a></nav><div class="header-actions"><span class="secure-label"><span class="status-dot"></span> Demo account</span><a class="avatar" href="index.html" aria-label="Log out">AS</a></div></div></header>
+  <main class="container page-content narrow-page">
+    <a class="back-link" href="dashboard.html">← Back to overview</a>
+    <div class="page-heading transfer-heading"><div><span class="eyebrow">PAYMENTS</span><h1>Make a transfer</h1><p class="muted">Send money securely to another account.</p></div></div>
+    <div class="transfer-layout"><section class="panel transfer-panel"><div class="step-indicator"><span class="step-number">1</span><div><strong>Transfer details</strong><small>Enter recipient and amount</small></div><span class="step-label">STEP 1 OF 1</span></div>
+      <form id="transferForm" class="transfer-form">
+        <label for="fromAccount">From account</label><select id="fromAccount" name="fromAccount" required><option value="checking">Checking · •••• 1234 — ₹4,25,680.50</option></select>
+        <label for="recipient">Recipient name</label><input id="recipient" name="recipient" type="text" placeholder="Full name of recipient" minlength="2" pattern="[A-Za-z ]+" title="Enter a valid name using letters and spaces" required>
+        <label for="account">Recipient account number</label><input id="account" name="account" type="text" inputmode="numeric" placeholder="Enter 8–18 digit account number" pattern="[0-9]{8,18}" title="Account number must contain 8 to 18 digits" required>
+        <label for="ifsc">IFSC code <span class="optional">(demo format)</span></label><input id="ifsc" name="ifsc" type="text" placeholder="e.g. DEMO0123456" pattern="[A-Za-z]{4}0[A-Za-z0-9]{6}" title="Enter an IFSC-style code, for example DEMO0123456" required>
+        <label for="amount">Transfer amount</label><div class="amount-input"><span>₹</span><input id="amount" name="amount" type="number" placeholder="0.00" min="1" max="50000" step="0.01" required></div><small class="field-hint below">Demo transfer limit: ₹50,000 per transaction</small>
+        <label for="note">Payment note <span class="optional">(optional)</span></label><input id="note" name="note" type="text" maxlength="80" placeholder="What is this transfer for?">
+        <div class="form-notice"><span>ⓘ</span><p>This is a demo form. No real funds will be transferred.</p></div>
+        <button class="button button-primary button-full" type="submit">Review transfer <span aria-hidden="true">→</span></button>
+      </form>
+    </section><aside class="panel help-panel"><span class="icon-bubble">✓</span><h3>Before you send</h3><ul><li>Double-check the recipient details.</li><li>Transfers in this demo are not real.</li><li>Never share your password or OTP.</li></ul><div class="help-contact"><small>Need help?</small><strong>Contact demo support</strong></div></aside></div>
+    <p class="demo-footer">DemoBank is a fictional practice website. No real accounts or transactions are connected.</p>
+  </main>
+  <script src="flow.js"></script>
+</body>
+</html>

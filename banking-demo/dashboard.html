@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | DemoBank</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">D</span> DemoBank</a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="active" href="dashboard.html">Overview</a><a href="transfer.html">Transfers</a></nav>
+    <div class="header-actions"><span class="secure-label"><span class="status-dot"></span> Demo account</span><a class="avatar" href="index.html" aria-label="Log out">AS</a></div>
+  </div></header>
+
+  <main class="container page-content">
+    <div class="page-heading"><div><span class="eyebrow">MONDAY, DECEMBER 16, 2026</span><h1>Good morning, Aanya</h1><p class="muted">Here’s what’s happening with your accounts today.</p></div><a class="button button-primary" href="transfer.html"><span aria-hidden="true">＋</span> New transfer</a></div>
+
+    <section class="summary-grid" aria-label="Account summary">
+      <article class="summary-card balance-card"><div class="card-top"><span>Total balance</span><span class="icon-bubble">₹</span></div><p class="amount">₹4,25,680<span>.50</span></p><p class="positive">↑ 2.4% <span class="muted">this month</span></p><div class="balance-line"><span></span></div></article>
+      <article class="summary-card"><div class="card-top"><span>Monthly income</span><span class="icon-bubble green">↗</span></div><p class="amount">₹85,000<span>.00</span></p><p class="muted">Last received Dec 1</p></article>
+      <article class="summary-card"><div class="card-top"><span>Monthly spending</span><span class="icon-bubble orange">↘</span></div><p class="amount">₹32,450<span>.75</span></p><p class="muted">Within your monthly budget</p></article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel transactions-panel"><div class="panel-heading"><div><h2>Recent transactions</h2><p class="muted">Your latest account activity</p></div><a class="text-link" href="transfer.html">View all →</a></div>
+        <div class="transaction-list">
+          <div class="transaction"><span class="transaction-icon purple">GS</span><div class="transaction-info"><strong>Grocery Store</strong><small>Today · Shopping</small></div><strong class="debit">−₹2,450.00</strong></div>
+          <div class="transaction"><span class="transaction-icon mint">SL</span><div class="transaction-info"><strong>Monthly salary</strong><small>Dec 1 · Income</small></div><strong class="credit">+₹85,000.00</strong></div>
+          <div class="transaction"><span class="transaction-icon peach">EB</span><div class="transaction-info"><strong>Electricity bill</strong><small>Nov 28 · Utilities</small></div><strong class="debit">−₹1,820.50</strong></div>
+          <div class="transaction"><span class="transaction-icon blue">CF</span><div class="transaction-info"><strong>Café Morning</strong><small>Nov 26 · Dining</small></div><strong class="debit">−₹540.00</strong></div>
+        </div>
+      </article>
+      <aside class="panel account-panel"><div class="panel-heading"><div><h2>Your account</h2><p class="muted">Primary checking</p></div><span class="icon-bubble">•••</span></div><div class="bank-card"><span>DemoBank</span><span class="chip">▦</span><div class="bank-number">•••• &nbsp; •••• &nbsp; •••• &nbsp; 1234</div><div class="bank-card-bottom"><span>AANYA SHARMA</span><span>VISA</span></div></div><div class="account-detail"><span>Account type</span><strong>Checking account</strong></div><div class="account-detail"><span>Account status</span><strong class="credit">● Active</strong></div><a class="button button-outline button-full" href="transfer.html">Manage account</a></aside>
+    </section>
+    <p class="demo-footer">DemoBank is a fictional practice website. No real accounts or transactions are connected.</p>
+  </main>
+</body>
+</html>

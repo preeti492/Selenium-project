@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Securely access your DemoBank practice account.">
+  <title>Sign in | DemoBank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-intro">
+      <a class="brand brand-light" href="index.html"><span class="brand-mark">D</span> DemoBank</a>
+      <div class="intro-copy">
+        <span class="eyebrow">A smarter way to bank</span>
+        <h1>Your money.<br>In good hands.</h1>
+        <p>Explore a safe, simple banking demo built for practice and testing.</p>
+        <div class="trust-note"><span class="status-dot"></span> Demo environment · No real money</div>
+      </div>
+      <span class="decor decor-one"></span><span class="decor decor-two"></span>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+        <div class="mobile-brand"><a class="brand" href="index.html"><span class="brand-mark">D</span> DemoBank</a></div>
+        <span class="eyebrow">WELCOME BACK</span>
+        <h2>Sign in to your account</h2>
+        <p class="muted">Enter your details to continue to online banking.</p>
+
+        <form id="loginForm">
+          <label for="name">Full name</label><input id="name" name="name" type="text" minlength="2" pattern="[A-Za-z ]+" autocomplete="name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a valid 10-digit Indian mobile number" autocomplete="tel-national" required>
+          <label for="password">Password</label><input id="password" name="password" type="password" minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}" title="At least 8 characters, with uppercase, lowercase, and a number" autocomplete="current-password" required>
+          <button class="button button-primary button-full" type="submit">Continue to transaction →</button>
+        </form>
+        <p class="demo-disclaimer"><span aria-hidden="true">ⓘ</span> Practice site only. Do not enter real banking credentials.</p>
+      </div>
+      <footer class="auth-footer">© 2026 DemoBank · Privacy · Help</footer>
+    </section>
+  </main>
+  <script src="flow.js"></script>
+</body>
+</html>
